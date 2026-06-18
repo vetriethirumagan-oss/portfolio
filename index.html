@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vetrie Thirumagan | Premium Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;scroll-behavior:smooth}
+body{background:linear-gradient(135deg,#020617,#0f172a,#1e293b);color:#fff;transition:.4s}
+body.light{background:#f4f4f4;color:#111}
+nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:18px 8%;background:rgba(2,6,23,.85);backdrop-filter:blur(10px);z-index:1000}
+body.light nav{background:rgba(255,255,255,.9)}
+.logo{font-size:30px;font-weight:bold;color:#3b82f6}
+nav ul{display:flex;gap:20px;list-style:none}
+nav a{text-decoration:none;color:inherit}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:120px 20px}
+.profile-pic{width:240px;height:240px;border-radius:50%;object-fit:cover;border:5px solid #3b82f6;box-shadow:0 0 30px rgba(59,130,246,.8)}
+.hero h1{font-size:60px;margin:20px 0}
+.hero span{color:#3b82f6}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+.btn{padding:12px 22px;border-radius:10px;background:#2563eb;color:#fff;text-decoration:none;border:none;cursor:pointer}
+.secondary{background:#1e293b;border:1px solid #3b82f6}
+section{padding:90px 10%}
+.section-title{text-align:center;color:#3b82f6;margin-bottom:35px;font-size:38px}
+.card,.project,.skill{background:#1e293b;padding:20px;border-radius:15px}
+body.light .card,body.light .project,body.light .skill{background:#ddd;color:#111}
+.skills,.projects,.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.progress{height:10px;background:#334155;border-radius:10px;overflow:hidden;margin-top:10px}
+.bar{height:100%;background:#3b82f6;animation:grow 2s}
+@keyframes grow{from{width:0}}
+.project:hover{transform:translateY(-6px)}
+.contact{text-align:center}
+footer{text-align:center;padding:20px;background:#020617}
+.counter{margin-top:20px}
+@media(max-width:768px){.hero h1{font-size:40px}nav{flex-direction:column;gap:10px}}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">VT</div>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<button id="themeBtn" class="btn secondary">🌙 Mode</button>
+</nav>
+
+<section class="hero">
+<img src="profile.png" class="profile-pic" alt="Vetrie">
+<h1>Hi, I'm <span>Vetrie Thirumagan</span></h1>
+<p>Final Year AI & Data Science Student | Aspiring AI Engineer</p>
+<div class="buttons">
+<a href="resume.pdf" download class="btn">📄 Resume</a>
+<a href="https://github.com/vetriethirumagan-oss" target="_blank" class="btn secondary">💻 GitHub</a>
+<a href="https://www.linkedin.com/in/vetrie-thirumagan-k-s-39593b402" target="_blank" class="btn secondary">💼 LinkedIn</a>
+</div>
+<div class="counter">
+<img src="https://visitor-badge.laobi.icu/badge?page_id=vetriethirumagan.portfolio">
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<div class="card">Final Year AI & Data Science student at Dhanalakshmi Srinivasan Engineering College, Perambalur. Passionate about AI, ML, Data Analytics and Software Development.</div>
+</section>
+
+<section id="education">
+<h2 class="section-title">Education</h2>
+<div class="card">
+<h3>B.Tech Artificial Intelligence & Data Science</h3>
+<p>DSEC, Perambalur (2023 - 2027)</p>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title">Skills</h2>
+<div class="skills">
+<div class="skill">Python<div class="progress"><div class="bar" style="width:85%"></div></div></div>
+<div class="skill">Machine Learning<div class="progress"><div class="bar" style="width:75%"></div></div></div>
+<div class="skill">SQL<div class="progress"><div class="bar" style="width:80%"></div></div></div>
+<div class="skill">HTML & CSS<div class="progress"><div class="bar" style="width:90%"></div></div></div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title">Projects</h2>
+<div class="projects">
+<div class="project"><h3>AI Project</h3><p>Add project image and description.</p></div>
+<div class="project"><h3>Data Science Project</h3><p>Add project image and description.</p></div>
+<div class="project"><h3>Portfolio Website</h3><p>Responsive personal portfolio.</p></div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Certifications</h2>
+<div class="certs">
+<div class="project">Python Programming (In Progress)</div>
+<div class="project">Machine Learning (In Progress)</div>
+<div class="project">Data Analytics (In Progress)</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="section-title">Contact</h2>
+<p>📧 vetriethirumagan@gmail.com</p>
+<p>📱 9360127518</p>
+<p><a href="https://github.com/vetriethirumagan-oss">GitHub</a></p>
+<p><a href="https://www.linkedin.com/in/vetrie-thirumagan-k-s-39593b402">LinkedIn</a></p>
+</section>
+
+<footer>© 2026 Vetrie Thirumagan | Premium Portfolio</footer>
+
+<script>
+document.getElementById('themeBtn').onclick=()=>document.body.classList.toggle('light');
+</script>
+</body>
+</html>
